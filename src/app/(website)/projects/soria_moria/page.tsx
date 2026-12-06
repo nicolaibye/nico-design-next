@@ -32,6 +32,7 @@ const SoriaMoria = () => {
               width={1000}
               height={1000}
               priority
+              unoptimized
             />
             <Image
               src="https://res.cloudinary.com/dg0c4lry9/image/upload/v1778439934/mob_logo_t090c6.gif"
@@ -40,6 +41,7 @@ const SoriaMoria = () => {
               width={1000}
               height={1000}
               priority
+              unoptimized
             />
             <video
               src="https://res.cloudinary.com/dg0c4lry9/video/upload/v1778438880/SoMo_bg_gradient_e85gnc.mp4"
